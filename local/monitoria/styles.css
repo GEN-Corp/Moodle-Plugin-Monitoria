@@ -1,0 +1,75 @@
+/* Native Moodle-friendly styling for local_monitoria (GEN Corp / NextCodeGen) */
+.local-monitoria-wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.local-monitoria-header-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.local-monitoria-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+}
+
+.local-monitoria-kpi {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    padding: 0.9rem 1rem;
+}
+
+.local-monitoria-kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0f6cbf;
+}
+
+.local-monitoria-kpi-label {
+    font-size: 0.85rem;
+    color: #5a626a;
+    margin-top: 0.25rem;
+}
+
+.local-monitoria-card {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.local-monitoria-wrap .btn,
+.local-monitoria-wrap .nav-link {
+    min-height: 40px;
+}
+
+.local-monitoria-ticket-msgs {
+    background: #f8f9fa;
+    border-left: 3px solid #0f6cbf;
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem;
+    margin: 0.75rem 0;
+}
+
+.local-monitoria-footer-sig {
+    margin-top: 2rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e9ecef;
+    font-size: 0.8rem;
+    color: #6c757d;
+    text-align: right;
+}
