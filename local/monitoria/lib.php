@@ -34,8 +34,20 @@ defined('MOODLE_INTERNAL') || die();
  * @param context_course $context The course context.
  */
 function local_monitoria_extend_navigation_course(navigation_node $navigation, stdClass $course, context_course $context): void {
+    global $DB;
+
     if (!has_capability('local/monitoria:view', $context)) {
         return;
+    }
+
+    // Only show the Monitoria tab to students if this course actually has active monitoring (monitors or open slots).
+    // Teachers always see it so they can assign monitors and enable monitoring for the course.
+    if (!has_capability('local/monitoria:manage', $context)) {
+        $hasmonitors = $DB->record_exists('local_monitoria_monitors', ['courseid' => $course->id, 'active' => 1]);
+        $hasslots = $DB->record_exists('local_monitoria_slots', ['courseid' => $course->id, 'status' => 'open']);
+        if (!$hasmonitors && !$hasslots) {
+            return;
+        }
     }
 
     $url = new moodle_url('/local/monitoria/index.php', ['courseid' => $course->id]);
