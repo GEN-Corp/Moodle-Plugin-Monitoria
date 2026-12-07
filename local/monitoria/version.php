@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_monitoria';
-$plugin->version   = 2026120700;
+$plugin->version   = 2026120701;
 $plugin->requires  = 2022112800; // Moodle 4.1+ (compatible with 4.1 - 4.5 LTS).
 $plugin->maturity  = MATURITY_BETA;
-$plugin->release   = '1.0.0-mvp';
+$plugin->release   = '1.0.1-mvp';
